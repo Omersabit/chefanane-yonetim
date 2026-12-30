@@ -24,7 +24,7 @@
   }
   const backgrounds = {
     light: '#F3EFE6',
-    dark: '#12110F',
+    dark: '#0B0B0C',
   };
   // Kaldirilmis tema anahtari -> kalan tema (`LEGACY_THEME_MODES`).
   const legacy = { night: 'dark', moonlight: 'dark' };
