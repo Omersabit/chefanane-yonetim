@@ -8,7 +8,7 @@
  *
  * Kural uygulamayla AYNIDIR: kayitli secim (`state/themeDefault.ts`,
  * `THEME_MODE_KEY`) yoksa tarayicinin / isletim sisteminin temasi
- * (react-native-web `Appearance`: yalnizca "dark" eslesirse Espresso). Renkler
+ * (react-native-web `Appearance`: yalnizca "dark" eslesirse Gece). Renkler
  * `config/theme.ts` paletlerinin `background` degerleridir; `legacy`
  * kaldirilmis tema anahtarlarinin karsiligidir (`LEGACY_THEME_MODES`). Ikisi
  * degisirse burasi da guncellenir; tema testi (`theme-modes.test.ts`)
@@ -24,12 +24,10 @@
   }
   const backgrounds = {
     light: '#F3EFE6',
-    dark: '#151210',
-    night: '#111A2E',
-    moonlight: '#0E1218',
+    dark: '#12110F',
   };
-  // Kaldirilmis tema anahtari -> kalan tema (bugun bos; `LEGACY_THEME_MODES`).
-  const legacy = {};
+  // Kaldirilmis tema anahtari -> kalan tema (`LEGACY_THEME_MODES`).
+  const legacy = { night: 'dark', moonlight: 'dark' };
   if (mode !== null && Object.prototype.hasOwnProperty.call(legacy, mode)) {
     mode = legacy[mode];
   }
